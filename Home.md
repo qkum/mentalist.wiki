@@ -1,6 +1,6 @@
-Mentalist Wiki
+Backup of Mentalist Wiki.
 
-
+I hate when the stuff suddenly disappears from the internet.
 
 
 Welcome to the Mentalist wiki.
